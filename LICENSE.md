@@ -1,0 +1,29 @@
+# Lisans
+
+**Oyunun kodu:** © 2026 Kadir Canyak. Tüm hakları saklıdır. Yazılı izin olmadan kopyalanamaz, değiştirilemez ve yayımlanamaz. Bu not aşağıdaki üçüncü taraf içerikleri ve harita verisini kapsamaz; onlar kendi lisanslarına tabidir.
+
+# Kaynaklar
+
+- **Harita verisi** (`veri/`): © OpenStreetMap katkıda bulunanlar, [ODbL 1.0](https://www.openstreetmap.org/copyright). `veri/sehir.json` bu veriden türetilmiştir ve aynı lisansla paylaşılır.
+- **Bina gözlemleri** (`veri/gozlem.json`): Kat, renk, pencere düzeni ve dükkân türü, "İstanbul Kadıköy Bustling Streets Walking Tour 4K UHD" (Walking Tours TV, Eylül 2022 çekimi, https://youtu.be/CU_vfGqQmuA) izlenerek elle not alındı. Videodan görüntü, kare veya ses kullanılmadı; proje kanalla bağlantılı değildir.
+- **Yükseklik** (`veri/yukseklik-*.png`): AWS Terrain Tiles (Terrarium), Mapzen/Tilezen. Kaynakları: [atıf listesi](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+- **Boğa meydanı ve Bahariye** (`veri/gozlem.json`, `js/sokak.js`): Aşağıdaki Wikimedia Commons fotoğraflarına bakılarak not edildi; fotoğrafların kendisi projede yoktur.
+  - [Altıyol Tramvay İstasyonu T3 2025.jpg](https://commons.wikimedia.org/wiki/File:Alt%C4%B1yol_Tramvay_%C4%B0stasyonu_T3_2025.jpg)
+  - [Altıyol.jpg](https://commons.wikimedia.org/wiki/File:Alt%C4%B1yol.jpg)
+  - [Altıyol - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Alt%C4%B1yol_-_panoramio.jpg), M. PINARCI, CC BY-SA 3.0
+  - [Kadıköy Boğa Heykeli 1574](https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_-_Kad%C4%B1k%C3%B6y_Bo%C4%9Fa_Heykeli_1574.jpg) ve [1575](https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_-_Kad%C4%B1k%C3%B6y_Bo%C4%9Fa_Heykeli_1575.jpg), Phyrexian, CC BY-SA 4.0
+  - [Kadıköy Bahariye Street.jpg](https://commons.wikimedia.org/wiki/File:Kad%C4%B1k%C3%B6y_Bahariye_Street.jpg), Antoloji, CC BY-SA 4.0
+- **Bank, lamba, konteyner** (`asset/esya.json`): KayKit City Builder Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LISANS.txt`.
+- **Manav kasaları** (`asset/lokanta.json`): KayKit Restaurant Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LOKANTA-LISANS.txt`.
+- **Yüzey dokuları** (`asset/doku/*.jpg`): ambientCG, CC0 1.0: Asphalt009, PavingStones029, PavingStones109, PavingStones001, PavingStones134, PaintedPlaster017, PaintedPlaster012, Bricks012 (https://ambientcg.com, lisans: https://docs.ambientcg.com/license). `araclar/doku.py` ile küçültüldü.
+- **İnsanlar** (`asset/kisi.json`): Quaternius Ultimate Modular Men ve Ultimate Modular Women, CC0 1.0 (https://quaternius.com). Renk takımları bu projeye ait.
+- **Yürüme, koşma, durma ve konuşma hareketleri** (`asset/hareket.json`): The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Ticari üründe kullanılabilir; ham hareket verisi tek başına satılamaz. BVH çevirisi: Bruce Hahne (cgspeed.com).
+- **Oturma, telefon ve kol kavuşturma duruşları** (`asset/hareket.json`): Quaternius Universal Animation Library 1 ve 2 (Standard), CC0 1.0.
+- **Perde ve stor dokusu** (`asset/doku/perde.png`): Quaternius Downtown City MegaKit, CC0 1.0.
+- **Levha, grafiti, afiş, reklam ve tabelalar** (`js/etiket.js`): bu proje için kodla çizildi; gerçek marka, afiş veya grafiti kopyası değildir.
+- **Arabalar, dolmuş, otobüsler, tramvay, vapur, motosiklet ve scooter** (`asset/arac.json`, `asset/doku/arac-*.webp`): mint.gg, CC0 1.0 (https://mint.gg/free-3d-models). `araclar/arac.mjs` ile küçültüldü ve renkleri uyarlandı.
+- **Sesler** (`asset/ses/`): OpenGameArt, CC0 1.0. Adımlar: Fantozzi's Footsteps ve Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds, CC0) birleşimi; martılar: Solo Seagull Sound Effects; şehir: Misc SFX Pack; trafik: 100 CC0 SFX #2; deniz: Sea and River Wave Sounds; kedi: Meow ve Baby Animals Sounds Pack; vapur: Foghorn; menü: Menu Sounds ve 10 Clicks and Switches. Tramvay çanı kodla üretilir.
+- **Kediler, pencere çizimleri, dükkân içleri, kafe masa ve sandalyeleri, ağaçlar, Boğa**: bu proje için kodla üretildi (`js/`).
+- **three.js** r147: MIT.
+
+Dükkân adları uydurmadır. `veri/sehir.json` içindeki `isyeri` listesi, OpenStreetMap'teki her işletmenin türünü ve kayıt numarasını tutar; haritada kaydı olmayan cephelere cadde dokusuna göre dükkân eklenir.
