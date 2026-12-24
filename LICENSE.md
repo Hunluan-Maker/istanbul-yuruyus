@@ -16,7 +16,7 @@
 - **Bank, lamba, konteyner** (`asset/esya.json`): KayKit City Builder Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LISANS.txt`.
 - **Manav kasaları** (`asset/lokanta.json`): KayKit Restaurant Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LOKANTA-LISANS.txt`.
 - **Yüzey dokuları** (`asset/doku/*.jpg`): ambientCG, CC0 1.0: Asphalt009, PavingStones029, PavingStones109, PavingStones001, PavingStones134, PaintedPlaster017, PaintedPlaster012, Bricks012 (https://ambientcg.com, lisans: https://docs.ambientcg.com/license). `araclar/doku.py` ile küçültüldü.
-- **İnsanlar** (`asset/kisi.json`): Quaternius Ultimate Modular Men ve Ultimate Modular Women, CC0 1.0 (https://quaternius.com). Renk takımları bu projeye ait.
+- **İnsanlar** (`asset/kisi.json`, `asset/doku/kisi-*.webp`): Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT lisansı (https://github.com/microsoft/Microsoft-Rocketbox). Lisans metni: `asset/ROCKETBOX-LISANS.txt`. İskelet ve ağlar bu oyun için küçültüldü.
 - **Yürüme, koşma, durma ve konuşma hareketleri** (`asset/hareket.json`): The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Ticari üründe kullanılabilir; ham hareket verisi tek başına satılamaz. BVH çevirisi: Bruce Hahne (cgspeed.com).
 - **Oturma, telefon ve kol kavuşturma duruşları** (`asset/hareket.json`): Quaternius Universal Animation Library 1 ve 2 (Standard), CC0 1.0.
 - **Perde ve stor dokusu** (`asset/doku/perde.png`): Quaternius Downtown City MegaKit, CC0 1.0.
