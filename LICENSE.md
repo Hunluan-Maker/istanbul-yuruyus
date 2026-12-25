@@ -44,7 +44,8 @@
 - **Oturma, telefon ve kol kavuşturma duruşları** (`asset/hareket.json`): Quaternius Universal Animation Library 1 ve 2 (Standard), CC0 1.0.
 - **Perde ve stor dokusu** (`asset/doku/perde.png`): Quaternius Downtown City MegaKit, CC0 1.0.
 - **Levha, grafiti, afiş, reklam ve tabelalar** (`js/etiket.js`): bu proje için kodla çizildi; gerçek marka, afiş veya grafiti kopyası değildir.
-- **Arabalar, dolmuş, otobüsler, tramvay, vapur, motosiklet ve scooter** (`asset/arac.json`, `asset/doku/arac-*.webp`): mint.gg, CC0 1.0 (https://mint.gg/free-3d-models). `araclar/arac.mjs` ile küçültüldü ve renkleri uyarlandı.
+- **Otomobiller, taksi, SUV, panelvan, dolmuş ve otobüs** (`asset/arac.json`, `asset/doku/arac-b.webp`): bu proje için Blender'da kodla kuruldu (`araclar/oto.py`). Belirli bir marka veya model kopyalanmadı.
+- **Tramvay, vapur, motosiklet ve scooter** (`asset/arac.json`, `asset/doku/arac-a.webp`): mint.gg, CC0 1.0 (https://mint.gg/free-3d-models). `araclar/arac.mjs` ile küçültüldü ve renkleri uyarlandı.
 - **Satıcı arabaları, sokak sanatçıları, kediler, köpekler, güvercinler, banklar, saksılar, çocuk parkı, bisikletler, tekneler ve çatı eşyası** (`asset/canli.json`, `asset/doku/canli-*.webp`): mint.gg, CC0 1.0. Model adları `araclar/sokak-liste.mjs` içindedir.
 - **Dükkân ve ev içi eşyaları** (`asset/ic.json`, `asset/doku/ic-*.webp`): mint.gg, CC0 1.0. Model adları `araclar/ic-liste.mjs` içindedir; `araclar/pisir.py` ile küçültüldü.
 - **Dükkân ve ev içi zemin ve duvarları** (`asset/doku/oda.webp`): ambientCG, CC0 1.0: WoodFloor007, WoodFloor016, WoodFloor010, Tiles014, Terrazzo012, Marble004, Tiles010, Tiles131, Tiles107, Planks014, PaintedPlaster017, Carpet012, Concrete016, Tiles036, Bricks012, Terrazzo005.
