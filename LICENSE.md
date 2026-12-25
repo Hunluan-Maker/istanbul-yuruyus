@@ -4,7 +4,9 @@
 
 # Kaynaklar
 
-- **Harita verisi** (`veri/`): © OpenStreetMap katkıda bulunanlar, [ODbL 1.0](https://www.openstreetmap.org/copyright). `veri/sehir.json` bu veriden türetilmiştir ve aynı lisansla paylaşılır.
+- **Harita verisi** (`veri/`): © OpenStreetMap katkıda bulunanlar, [ODbL 1.0](https://www.openstreetmap.org/copyright). `veri/kadikoy.json`, `veri/beyoglu.json` ve `veri/*-uzak.json` bu veriden türetilmiştir ve aynı lisansla paylaşılır.
+- **Haritada çizilmemiş binalar ve karşı kıyılar** (`veri/*.json`): Overture Maps Foundation, buildings teması, ODbL 1.0 (OpenStreetMap katkıda bulunanlar ve Microsoft ML Buildings).
+- **İşyeri adları ve türleri** (`veri/*.json`, `isyeri`): OpenStreetMap (ODbL 1.0) ve Overture Maps Foundation, places teması: Meta, Microsoft ve öteki katkıcılar [CDLA Permissive 2.0](https://cdla.dev/permissive-2-0/), AllThePlaces CC0 1.0, Foursquare Open Source Places © 2024 Foursquare Labs, Inc. [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Kayıtlar süzüldü, kısaltıldı ve en yakın cepheye yerleştirildi. İşletme adları sahiplerine aittir; oyunun bu işletmelerle bağlantısı yoktur, logo kullanılmaz.
 - **Bina gözlemleri** (`veri/gozlem.json`): Kat, renk, pencere düzeni ve dükkân türü, "İstanbul Kadıköy Bustling Streets Walking Tour 4K UHD" (Walking Tours TV, Eylül 2022 çekimi, https://youtu.be/CU_vfGqQmuA) izlenerek elle not alındı. Videodan görüntü, kare veya ses kullanılmadı; proje kanalla bağlantılı değildir.
 - **Yükseklik** (`veri/yukseklik-*.png`): AWS Terrain Tiles (Terrarium), Mapzen/Tilezen. Kaynakları: [atıf listesi](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 - **Boğa meydanı ve Bahariye** (`veri/gozlem.json`, `js/sokak.js`): Aşağıdaki Wikimedia Commons fotoğraflarına bakılarak not edildi; fotoğrafların kendisi projede yoktur.
@@ -33,4 +35,4 @@
 - **Pencere çizimleri, dükkân içleri, kafe masa ve sandalyeleri, simit ve kestane arabası, tezgâhlar, tablolar, Boğa**: bu proje için kodla üretildi (`js/`).
 - **three.js** r147: MIT.
 
-Dükkân adları uydurmadır. `veri/sehir.json` içindeki `isyeri` listesi, OpenStreetMap'teki her işletmenin türünü ve kayıt numarasını tutar; haritada kaydı olmayan cephelere cadde dokusuna göre dükkân eklenir.
+Kaydı olmayan cephelere cadde dokusuna göre dükkân eklenir; bunların tabelasında ad değil tür yazar. Ayarlardaki "Dükkân adları: Uydurma" seçeneği gerçek adların yerine oyunun kendi adlarını koyar.

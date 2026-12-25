@@ -1,6 +1,6 @@
-# Kadıköy'de yürüyüş
+# İstanbul'da yürüyüş
 
-Kadıköy Çarşı'nın gerçek sokaklarında yürünen 3D keşif oyunu.
+Kadıköy ve Beyoğlu'nun gerçek sokaklarında yürünen 3D keşif oyunu.
 
 **Oyna:** https://hunluan-maker.github.io/istanbul-yuruyus/
 
