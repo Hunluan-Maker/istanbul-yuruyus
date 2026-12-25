@@ -30,6 +30,7 @@
   - [Taksim Cumhuriyet Anıtı 2018-08-21 12.08.21 1791884879.JPG](https://commons.wikimedia.org/wiki/File%3ATaksim_Cumhuriyet_An%C4%B1t%C4%B1_2018-08-21_12.08.21_1791884879.JPG), Antonina Vyshnevska, CC BY-SA 4.0
   - [İstanbul (20.03.2023) 44.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%B0stanbul_%2820.03.2023%29_44.jpg), Gargarapalvin, CC BY 4.0
   - [Istanbul, Turkey (November 2023) - 659.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_Turkey_%28November_2023%29_-_659.jpg), Another Believer, CC BY-SA 4.0
+- **Galata Kulesi modeli** (`asset/galata.json`, `asset/doku/galata.webp`): bu proje için Blender'da kodla kuruldu (`araclar/galata.py`); hazır model veya fotoğraf dokusu içermez.
 - **Lamba** (`asset/esya.json`): KayKit City Builder Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LISANS.txt`.
 - **Manav kasaları** (`asset/lokanta.json`): KayKit Restaurant Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LOKANTA-LISANS.txt`.
 - **Yüzey dokuları** (`asset/doku/*.jpg`): ambientCG, CC0 1.0: Asphalt009, PavingStones029, PavingStones109, PavingStones001, PavingStones134, PaintedPlaster017, PaintedPlaster012, Bricks012 (https://ambientcg.com, lisans: https://docs.ambientcg.com/license). `araclar/doku.py` ile küçültüldü.
