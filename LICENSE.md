@@ -35,9 +35,143 @@
   - [Taksim Cumhuriyet Anıtı 2018-08-21 12.08.21 1791884879.JPG](https://commons.wikimedia.org/wiki/File%3ATaksim_Cumhuriyet_An%C4%B1t%C4%B1_2018-08-21_12.08.21_1791884879.JPG), Antonina Vyshnevska, CC BY-SA 4.0
   - [İstanbul (20.03.2023) 44.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%B0stanbul_%2820.03.2023%29_44.jpg), Gargarapalvin, CC BY 4.0
   - [Istanbul, Turkey (November 2023) - 659.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_Turkey_%28November_2023%29_-_659.jpg), Another Believer, CC BY-SA 4.0
+- **Model ayrıntıları için bakılan ek fotoğraflar** (oyunda yer almaz, yalnızca biçim ve renk için bakıldı):
+  - [03247-Istanbul-DolmabahcePalace (27147503082).jpg](https://commons.wikimedia.org/wiki/File%3A03247-Istanbul-DolmabahcePalace_%2827147503082%29.jpg), xiquinhosilva, CC BY 2.0
+  - [03247-Istanbul-DolmabahcePalace-ClockTower (26785121153).jpg](https://commons.wikimedia.org/wiki/File%3A03247-Istanbul-DolmabahcePalace-ClockTower_%2826785121153%29.jpg), xiquinhosilva, CC BY 2.0
+  - [2007-03-11 03-17 Istanbul 082 Dolmabahce Palast (2719130098).jpg](https://commons.wikimedia.org/wiki/File%3A2007-03-11_03-17_Istanbul_082_Dolmabahce_Palast_%282719130098%29.jpg), Allie_Caulfield, CC BY 2.0
+  - [20131208 Istanbul 006.jpg](https://commons.wikimedia.org/wiki/File%3A20131208_Istanbul_006.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [20180114 Bosphorus 6936 (40147481971).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Bosphorus_6936_%2840147481971%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6885 (39435052064).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6885_%2839435052064%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6886 (40113997772).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6886_%2840113997772%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6888 (39435040714).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6888_%2839435040714%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6889 (39247842285).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6889_%2839247842285%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6924 (39247747185).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6924_%2839247747185%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6925 (39434935284).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6925_%2839434935284%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6927 (39434930464).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6927_%2839434930464%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [20180114 Dolmabahce 6928 (28366503689).jpg](https://commons.wikimedia.org/wiki/File%3A20180114_Dolmabahce_6928_%2828366503689%29.jpg), Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0
+  - [Clock Tower Dolmabahce.JPG](https://commons.wikimedia.org/wiki/File%3AClock_Tower_Dolmabahce.JPG), Serhinho, CC BY-SA 3.0
+  - [Barbaros Anıtı 2025-09-28 09-17-01.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_An%C4%B1t%C4%B1_2025-09-28_09-17-01.jpg), Özgür Arda BAYRAM, CC BY-SA 4.0
+  - [Barbaros Anıtı 2025-10-12 09-23-42.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_An%C4%B1t%C4%B1_2025-10-12_09-23-42.jpg), Özgür Arda BAYRAM, CC BY-SA 4.0
+  - [Barbaros Anıtı 2025-10-12 09-24-02.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_An%C4%B1t%C4%B1_2025-10-12_09-24-02.jpg), Özgür Arda BAYRAM, CC BY-SA 4.0
+  - [Barbaros Anıtı 2025-10-12 09-25-55.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_An%C4%B1t%C4%B1_2025-10-12_09-25-55.jpg), Özgür Arda BAYRAM, CC BY-SA 4.0
+  - [Barbaros Anıtı 2025-10-12 09-26-19.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_An%C4%B1t%C4%B1_2025-10-12_09-26-19.jpg), Özgür Arda BAYRAM, CC BY-SA 4.0
+  - [Barbaros Anıtı Önünde Anma Töreni - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_An%C4%B1t%C4%B1_%C3%96n%C3%BCnde_Anma_T%C3%B6reni_-_panoramio.jpg), gokcebim, CC BY-SA 3.0
+  - [Barbaros Anıtı-Beşiktaş-ÖCAL - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_An%C4%B1t%C4%B1-Be%C5%9Fikta%C5%9F-%C3%96CAL_-_panoramio.jpg), Hüseyin Öcal, CC BY 3.0
+  - [Barbaros Monument 20220227-2.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_Monument_20220227-2.jpg), Jelican9, CC BY-SA 4.0
+  - [Barbaros Monument 20220227.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_Monument_20220227.jpg), Jelican9, CC BY-SA 4.0
+  - [Barbaros Monument 20220506 093336.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_Monument_20220506_093336.jpg), Jelican9, CC BY-SA 4.0
+  - [Barbaros Monument 20220506 093347.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_Monument_20220506_093347.jpg), Jelican9, CC BY-SA 4.0
+  - [Barbaros Monument 20220506 093409.jpg](https://commons.wikimedia.org/wiki/File%3ABarbaros_Monument_20220506_093409.jpg), Jelican9, CC BY-SA 4.0
+  - [20260212 Istanbul 01 (13395).jpg](https://commons.wikimedia.org/wiki/File%3A20260212_Istanbul_01_%2813395%29.jpg), Sergey A., CC BY 4.0
+  - [20260212 Istanbul 01 (18538).jpg](https://commons.wikimedia.org/wiki/File%3A20260212_Istanbul_01_%2818538%29.jpg), Sergey A., CC BY 4.0
+  - [20260212 Istanbul 01 (71547).jpg](https://commons.wikimedia.org/wiki/File%3A20260212_Istanbul_01_%2871547%29.jpg), Sergey A., CC BY 4.0
+  - [20260212 Istanbul 01 (76829).jpg](https://commons.wikimedia.org/wiki/File%3A20260212_Istanbul_01_%2876829%29.jpg), Sergey A., CC BY 4.0
+  - [Istanbul Night (7697772600).jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_Night_%287697772600%29.jpg), michael clarke stuff, CC BY-SA 2.0
+  - [Istanbul, İstanbul, Turkey - panoramio - HALUK COMERTEL (33).jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_%C4%B0stanbul%2C_Turkey_-_panoramio_-_HALUK_COMERTEL_%2833%29.jpg), HALUK COMERTEL, CC BY 3.0
+  - [Istanbul-beşiktaş-boğaziçi-bosphorus - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul-be%C5%9Fikta%C5%9F-bo%C4%9Fazi%C3%A7i-bosphorus_-_panoramio.jpg), HALUK COMERTEL, CC BY 3.0
+  - [Istanbul-beşiktaş-boğaziçi-bosphour - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul-be%C5%9Fikta%C5%9F-bo%C4%9Fazi%C3%A7i-bosphour_-_panoramio.jpg), HALUK COMERTEL, CC BY 3.0
+  - [MOSQUE - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3AMOSQUE_-_panoramio.jpg), HALUK COMERTEL, CC BY 3.0
+  - [Sinan Pasha Mosque 0680.jpg](https://commons.wikimedia.org/wiki/File%3ASinan_Pasha_Mosque_0680.jpg), Dosseman, CC BY-SA 4.0
+  - [Sinan Pasha Mosque 5939.jpg](https://commons.wikimedia.org/wiki/File%3ASinan_Pasha_Mosque_5939.jpg), Dosseman, CC BY-SA 4.0
+  - [Sinan Pasha Mosque, dome and minaret 2.jpg](https://commons.wikimedia.org/wiki/File%3ASinan_Pasha_Mosque%2C_dome_and_minaret_2.jpg), Mustafa-trit20, CC BY-SA 4.0
+  - [-i---i- (34845209836).jpg](https://commons.wikimedia.org/wiki/File%3A-i---i-_%2834845209836%29.jpg), Thomas Woodtli from Zürich, Switzerland, CC BY-SA 2.0
+  - [20131208 Istanbul 016.jpg](https://commons.wikimedia.org/wiki/File%3A20131208_Istanbul_016.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [Besiktas ferry landing.JPG](https://commons.wikimedia.org/wiki/File%3ABesiktas_ferry_landing.JPG), Orhan Bilgin (Zargan), CC BY 2.5
+  - [Beşiktaş (Kadıköy)İskelesi- ÖCAL - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_%28Kad%C4%B1k%C3%B6y%29%C4%B0skelesi-_%C3%96CAL_-_panoramio.jpg), Hüseyin Öcal, CC BY 3.0
+  - [Beşiktaş Pier 20220506 100243.jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_Pier_20220506_100243.jpg), Jelican9, CC BY-SA 4.0
+  - [Beşiktaş Pier 20220506 100259.jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_Pier_20220506_100259.jpg), Jelican9, CC BY-SA 4.0
+  - [Beşiktaş Pier in September 2021 (1).jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_Pier_in_September_2021_%281%29.jpg), Jelican9, CC BY-SA 4.0
+  - [Beşiktaş Pier in September 2021 (2).jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_Pier_in_September_2021_%282%29.jpg), Jelican9, CC BY-SA 4.0
+  - [Beşiktaş Pier in September 2021 (3).jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_Pier_in_September_2021_%283%29.jpg), Jelican9, CC BY-SA 4.0
+  - [Beşiktaş Pier in September 2021 (4).jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_Pier_in_September_2021_%284%29.jpg), Jelican9, CC BY-SA 4.0
+  - [Beşiktaş Pier in September 2021 (5).jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_Pier_in_September_2021_%285%29.jpg), Jelican9, CC BY-SA 4.0
+  - [Beşiktaş pier late afternoon.jpg](https://commons.wikimedia.org/wiki/File%3ABe%C5%9Fikta%C5%9F_pier_late_afternoon.jpg), vlyalcin, CC BY-SA 4.0
+  - [Ferries Timetable, 1952 İstanbul (14220447456).jpg](https://commons.wikimedia.org/wiki/File%3AFerries_Timetable%2C_1952_%C4%B0stanbul_%2814220447456%29.jpg), SALTOnline, No restrictions
+  - [Istanbul Ferry Lines 175th Anniversary 3D Print.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_Ferry_Lines_175th_Anniversary_3D_Print.jpg), Kurmanbek, CC BY-SA 4.0
+  - [20131205 Istanbul 162.jpg](https://commons.wikimedia.org/wiki/File%3A20131205_Istanbul_162.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [20131205 Istanbul 176.jpg](https://commons.wikimedia.org/wiki/File%3A20131205_Istanbul_176.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [20131206 Istanbul 003.jpg](https://commons.wikimedia.org/wiki/File%3A20131206_Istanbul_003.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [20131206 Istanbul 130.jpg](https://commons.wikimedia.org/wiki/File%3A20131206_Istanbul_130.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [Bosphore 0008.jpg](https://commons.wikimedia.org/wiki/File%3ABosphore_0008.jpg), Attaleiv, CC BY-SA 3.0
+  - [Departing Kadıköy Ferry Terminal, Taksim Square - Gezi Park Protests, İstanbul - Flickr - Alan Hilditch.jpg](https://commons.wikimedia.org/wiki/File%3ADeparting_Kad%C4%B1k%C3%B6y_Ferry_Terminal%2C_Taksim_Square_-_Gezi_Park_Protests%2C_%C4%B0stanbul_-_Flickr_-_Alan_Hilditch.jpg), Alan Hilditch from Cleethorpes, North East Lincolnshire, CC BY 2.0
+  - [Istanbul 1979-09-12.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_1979-09-12.jpg), Oxfordian Kissuth, CC BY-SA 3.0
+  - [Istanbul 1979-09-16.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_1979-09-16.jpg), Oxfordian Kissuth, CC BY-SA 3.0
+  - [Istanbul ferry at sunset on the Bosphorus - Tarik Kaan Muslu.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_ferry_at_sunset_on_the_Bosphorus_-_Tarik_Kaan_Muslu.jpg), Tarikkaanmuslu, CC BY-SA 4.0
+  - [Istanbul ferry seagull.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_ferry_seagull.jpg), elif ayse, CC BY 2.0
+  - [Istanbul img 4894.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_img_4894.jpg), Gürkan Sengün, CC BY-SA 3.0
+  - [Istanbul img 4945.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_img_4945.jpg), Gürkan Sengün, CC BY-SA 3.0
+  - [Istanbul, İstanbul, Turkey - panoramio (86).jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_%C4%B0stanbul%2C_Turkey_-_panoramio_%2886%29.jpg), Akrep Scorpion, CC BY-SA 3.0
+  - [IstanbulFerry2009.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbulFerry2009.jpg), Elgaard, CC BY-SA 3.0
+  - [Istiklal.jpg](https://commons.wikimedia.org/wiki/File%3AIstiklal.jpg), yazar sayfada, CC BY-SA 2.5
+  - [Sergey A. Art - 2026 - Istiklal Street Tramway.png](https://commons.wikimedia.org/wiki/File%3ASergey_A._Art_-_2026_-_Istiklal_Street_Tramway.png), Sergey A., CC BY 4.0
+  - [Fahren ohne Fahrerlaubnis.jpg](https://commons.wikimedia.org/wiki/File%3AFahren_ohne_Fahrerlaubnis.jpg), Nérostrateur, CC BY 2.5
+  - [IstanbulNostalgicTram (1).JPG](https://commons.wikimedia.org/wiki/File%3AIstanbulNostalgicTram_%281%29.JPG), CeeGee, CC BY-SA 4.0
+  - [IstanbulNostalgicTram (2).JPG](https://commons.wikimedia.org/wiki/File%3AIstanbulNostalgicTram_%282%29.JPG), CeeGee, CC BY-SA 4.0
+  - [Istanbul City Collage.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_City_Collage.jpg), Forthenote, CC BY-SA 3.0
+  - [Istanbul collage 5g.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_collage_5g.jpg), Istanbul2010.jpg: Selda Yildiz und Erol Gülsen, Istanbul und, CC BY-SA 3.0
+  - [Istanbul collage 5h.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_collage_5h.jpg), Istanbul2010.jpg: Selda Yildiz und Erol Gülsen, Istanbul und, CC BY-SA 3.0
+  - [Istanbul collage 5i.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_collage_5i.jpg), Istanbul2010: Selda Yildiz und Erol Gülsen, Istanbul und Tür, CC BY-SA 3.0
+  - [Istanbul collage 5j.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_collage_5j.jpg), Istanbul2010.jpg: Selda Yildiz und Erol Gülsen, Istanbul und, CC BY-SA 3.0
+  - [Istanbul nostalgic tram.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_nostalgic_tram.jpg), Antoine Taveneaux, CC BY-SA 3.0
+  - [Istanbul nostalgic tram 2.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_nostalgic_tram_2.jpg), Antoine Taveneaux, CC BY-SA 3.0
+  - [Istanbul nostalgic tram 3.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_nostalgic_tram_3.jpg), Antoine Taveneaux, CC BY-SA 3.0
+  - [Istanbul nostalgic tram 4.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_nostalgic_tram_4.jpg), Antoine Taveneaux, CC BY-SA 3.0
+  - [20131207 Istanbul 037.jpg](https://commons.wikimedia.org/wiki/File%3A20131207_Istanbul_037.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [Altıyol - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3AAlt%C4%B1yol_-_panoramio.jpg), M. PINARCI, CC BY-SA 3.0
+  - [Istanbul Moda Tram Depot.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_Moda_Tram_Depot.jpg), Ex13, CC BY-SA 4.0
+  - [Istanbul, İstanbul, Turkey - panoramio (72).jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_%C4%B0stanbul%2C_Turkey_-_panoramio_%2872%29.jpg), Mehmet Sibel Sila, CC BY 3.0
+  - [Kadikoy 4img.jpg](https://commons.wikimedia.org/wiki/File%3AKadikoy_4img.jpg), Kadiköymodadtrassenbahn.jpg: User:Acp
+Bagdad_Caddesi-davidbe, CC BY-SA 3.0
+  - [Kadıköy Bahariye Street.jpg](https://commons.wikimedia.org/wiki/File%3AKad%C4%B1k%C3%B6y_Bahariye_Street.jpg), Antoloji, CC BY-SA 4.0
+  - [Moda Caddesi.jpg](https://commons.wikimedia.org/wiki/File%3AModa_Caddesi.jpg), Vano111ru, CC BY-SA 4.0
+  - [Moda Tramvay İstasyonu T3 2025.jpg](https://commons.wikimedia.org/wiki/File%3AModa_Tramvay_%C4%B0stasyonu_T3_2025.jpg), Kayra, CC BY 4.0
+  - [Moda İlkokulu Tramvay İstasyonu T3 2025.jpg](https://commons.wikimedia.org/wiki/File%3AModa_%C4%B0lkokulu_Tramvay_%C4%B0stasyonu_T3_2025.jpg), Kayra, CC BY 4.0
+  - [Moda İlkokulu.jpg](https://commons.wikimedia.org/wiki/File%3AModa_%C4%B0lkokulu.jpg), Vano111ru, CC BY-SA 4.0
+  - [58 Paradeta de rosquilles vora la porta de la Font Freda, o Soğuk Çeşme (Istanbul).jpg](https://commons.wikimedia.org/wiki/File%3A58_Paradeta_de_rosquilles_vora_la_porta_de_la_Font_Freda%2C_o_So%C4%9Fuk_%C3%87e%C5%9Fme_%28Istanbul%29.jpg), Enric, CC BY-SA 4.0
+  - [60 Parada de simitçi (rosquilles) vora el pont de Gàlata (Istanbul).jpg](https://commons.wikimedia.org/wiki/File%3A60_Parada_de_simit%C3%A7i_%28rosquilles%29_vora_el_pont_de_G%C3%A0lata_%28Istanbul%29.jpg), Enric, CC BY-SA 4.0
+  - [Istanbul Simit (1).JPG](https://commons.wikimedia.org/wiki/File%3AIstanbul_Simit_%281%29.JPG), Benreis, CC BY-SA 4.0
+  - [Istanbul Simit (2).JPG](https://commons.wikimedia.org/wiki/File%3AIstanbul_Simit_%282%29.JPG), Benreis, CC BY-SA 4.0
+  - [Simit cart (3180370514).jpg](https://commons.wikimedia.org/wiki/File%3ASimit_cart_%283180370514%29.jpg), Nico Crisafulli from USA, CC BY 2.0
+  - [Simit seller.jpg](https://commons.wikimedia.org/wiki/File%3ASimit_seller.jpg), Walter57, CC0
+  - [20131202 Istanbul 115.jpg](https://commons.wikimedia.org/wiki/File%3A20131202_Istanbul_115.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [20131205 Istanbul 144.jpg](https://commons.wikimedia.org/wiki/File%3A20131205_Istanbul_144.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [Castanea sativa fruit in Istanbul ap 001.jpg](https://commons.wikimedia.org/wiki/File%3ACastanea_sativa_fruit_in_Istanbul_ap_001.jpg), Slav4|Ariel Palmon, CC BY-SA 3.0
+  - [Chesnut Seller - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3AChesnut_Seller_-_panoramio.jpg), Tevfik Teker, CC BY 3.0
+  - [Chestnuts (75048675).jpeg](https://commons.wikimedia.org/wiki/File%3AChestnuts_%2875048675%29.jpeg), Kai, CC BY 3.0
+  - [Constantinopla (4160290551).jpg](https://commons.wikimedia.org/wiki/File%3AConstantinopla_%284160290551%29.jpg), Ana Raquel S. Hernandes from Sao Paulo, Brazil, CC BY-SA 2.0
+  - [Electric static at chestnut seller street cart. Istanbul, Turkey. (25383447743).jpg](https://commons.wikimedia.org/wiki/File%3AElectric_static_at_chestnut_seller_street_cart._Istanbul%2C_Turkey._%2825383447743%29.jpg), Jon Gudorf Photography, CC BY-SA 2.0
+  - [Istanbul img 4981.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_img_4981.jpg), Gürkan Sengün, CC BY-SA 3.0
+  - [Istanbul street vendor (1).JPG](https://commons.wikimedia.org/wiki/File%3AIstanbul_street_vendor_%281%29.JPG), Benreis, CC BY-SA 4.0
+  - [Istanbul street vendor (2).JPG](https://commons.wikimedia.org/wiki/File%3AIstanbul_street_vendor_%282%29.JPG), Benreis, CC BY-SA 4.0
+  - [Istanbul, Turkey (10582868363).jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_Turkey_%2810582868363%29.jpg), David Berkowitz from New York, NY, USA, CC BY 2.0
+  - [Istanbul, Turkey (10583034714).jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_Turkey_%2810583034714%29.jpg), David Berkowitz from New York, NY, USA, CC BY 2.0
+  - [20131208 Istanbul 023.jpg](https://commons.wikimedia.org/wiki/File%3A20131208_Istanbul_023.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [20131208 Istanbul 024.jpg](https://commons.wikimedia.org/wiki/File%3A20131208_Istanbul_024.jpg), Mark Ahsmann, CC BY-SA 3.0
+  - [2014-04-12 TaksimPlatz DenkmalDerRepublik.jpg](https://commons.wikimedia.org/wiki/File%3A2014-04-12_TaksimPlatz_DenkmalDerRepublik.jpg), TheRunnerUp, CC BY-SA 4.0
+  - [2014-04-12 TaksimPlatz1.jpg](https://commons.wikimedia.org/wiki/File%3A2014-04-12_TaksimPlatz1.jpg), TheRunnerUp, CC BY-SA 4.0
+  - [Ataturk in the Republic Monument-Taksim Square.jpg](https://commons.wikimedia.org/wiki/File%3AAtaturk_in_the_Republic_Monument-Taksim_Square.jpg), Yair Haklai, CC BY-SA 4.0
+  - [Ataturk in the Republic Monument.jpg](https://commons.wikimedia.org/wiki/File%3AAtaturk_in_the_Republic_Monument.jpg), Adam Jones, CC BY-SA 2.0
+  - [Atatürk statue - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3AAtat%C3%BCrk_statue_-_panoramio.jpg), Keith Ruffles, CC BY 3.0
+  - [Beyoğlu (14099665590).jpg](https://commons.wikimedia.org/wiki/File%3ABeyo%C4%9Flu_%2814099665590%29.jpg), Ryan Snyder, CC BY 2.0
+  - [Cumhuriyet Aniti.JPG](https://commons.wikimedia.org/wiki/File%3ACumhuriyet_Aniti.JPG), Scisa, CC BY-SA 3.0
+  - [Cumhuriyet Anıtı.jpg](https://commons.wikimedia.org/wiki/File%3ACumhuriyet_An%C4%B1t%C4%B1.jpg), İnan Kenan Olgar, CC BY-SA 4.0
+  - [Details of Monument of the Republic - Taksim (1).jpg](https://commons.wikimedia.org/wiki/File%3ADetails_of_Monument_of_the_Republic_-_Taksim_%281%29.jpg), Kurmanbek, CC BY-SA 4.0
+  - [Details of Monument of the Republic - Taksim (2).jpg](https://commons.wikimedia.org/wiki/File%3ADetails_of_Monument_of_the_Republic_-_Taksim_%282%29.jpg), Kurmanbek, CC BY-SA 4.0
+  - [Details of Monument of the Republic - Taksim (3).jpg](https://commons.wikimedia.org/wiki/File%3ADetails_of_Monument_of_the_Republic_-_Taksim_%283%29.jpg), Kurmanbek, CC BY-SA 4.0
+  - [Details of Monument of the Republic - Taksim (4).jpg](https://commons.wikimedia.org/wiki/File%3ADetails_of_Monument_of_the_Republic_-_Taksim_%284%29.jpg), Kurmanbek, CC BY-SA 4.0
+  - [20251011 Taksim Maksemi 01.jpg](https://commons.wikimedia.org/wiki/File%3A20251011_Taksim_Maksemi_01.jpg), Basak, CC0
+  - [20251011 Taksim Maksemi 02.jpg](https://commons.wikimedia.org/wiki/File%3A20251011_Taksim_Maksemi_02.jpg), Basak, CC0
+  - [20251011 Taksim Maksemi 03.jpg](https://commons.wikimedia.org/wiki/File%3A20251011_Taksim_Maksemi_03.jpg), Basak, CC0
+  - [20251011 Taksim Maksemi 04.jpg](https://commons.wikimedia.org/wiki/File%3A20251011_Taksim_Maksemi_04.jpg), Basak, CC0
+  - [20251011 Taksim Maksemi 05.jpg](https://commons.wikimedia.org/wiki/File%3A20251011_Taksim_Maksemi_05.jpg), Basak, CC0
+  - [Ferid Paşa Maksemi.jpg](https://commons.wikimedia.org/wiki/File%3AFerid_Pa%C5%9Fa_Maksemi.jpg), Mkurtel, CC0
+  - [Taksim Maksemi Çeşmesi IMG 5125.jpg](https://commons.wikimedia.org/wiki/File%3ATaksim_Maksemi_%C3%87e%C5%9Fmesi_IMG_5125.jpg), Ali Osman Dilekoğlu, CC BY-SA 4.0
+  - [Taksim Maksemi Çeşmesi IMG 5132.jpg](https://commons.wikimedia.org/wiki/File%3ATaksim_Maksemi_%C3%87e%C5%9Fmesi_IMG_5132.jpg), Ali Osman Dilekoğlu, CC BY-SA 4.0
+  - [Taksim Maksemi Çeşmesi IMG 6338.jpg](https://commons.wikimedia.org/wiki/File%3ATaksim_Maksemi_%C3%87e%C5%9Fmesi_IMG_6338.jpg), Ali Osman Dilekoğlu, CC BY-SA 4.0
+  - [Taksim Maksemi Çeşmesi IMG 6342.jpg](https://commons.wikimedia.org/wiki/File%3ATaksim_Maksemi_%C3%87e%C5%9Fmesi_IMG_6342.jpg), Ali Osman Dilekoğlu, CC BY-SA 4.0
 - **Galata Kulesi modeli** (`asset/galata.json`, `asset/doku/galata.webp`): bu proje için Blender'da kodla kuruldu (`araclar/galata.py`); hazır model veya fotoğraf dokusu içermez.
-- **Lamba** (`asset/esya.json`): KayKit City Builder Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LISANS.txt`.
-- **Manav kasaları** (`asset/lokanta.json`): KayKit Restaurant Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LOKANTA-LISANS.txt`.
+- **Cadde eşyası** (lamba, kafe masaları, manav ve balık tezgâhı, duba, çeşme, sahil bankı; `asset/cadde.json`, `asset/doku/cadde.webp`): bu proje için Blender'da kodla kuruldu (`araclar/cadde.py`).
+- **Anıtlar** (Cumhuriyet Anıtı, Taksim Maksemi, Barbaros Anıtı, Dolmabahçe Saat Kulesi; `asset/anita.json`, `asset/anitb.json`): bu proje için Blender'da kodla kuruldu (`araclar/anit.py`).
 - **Yüzey dokuları** (`asset/doku/*.jpg`): ambientCG, CC0 1.0: Asphalt009, PavingStones029, PavingStones109, PavingStones001, PavingStones134, PaintedPlaster017, PaintedPlaster012, Bricks012 (https://ambientcg.com, lisans: https://docs.ambientcg.com/license). `araclar/doku.py` ile küçültüldü.
 - **İnsanlar** (`asset/kisi.json`, `asset/kisi2.json`, `asset/doku/kisi-*.webp`): Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT lisansı (https://github.com/microsoft/Microsoft-Rocketbox). Lisans metni: `asset/ROCKETBOX-LISANS.txt`. İskelet ve ağlar bu oyun için küçültüldü.
 - **Yürüme, koşma, durma ve konuşma hareketleri** (`asset/hareket.json`): The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Ticari üründe kullanılabilir; ham hareket verisi tek başına satılamaz. BVH çevirisi: Bruce Hahne (cgspeed.com).
@@ -46,15 +180,16 @@
 - **Perde ve stor dokusu** (`asset/doku/perde.png`): Quaternius Downtown City MegaKit, CC0 1.0.
 - **Levha, grafiti, afiş, reklam ve tabelalar** (`js/etiket.js`): bu proje için kodla çizildi; gerçek marka, afiş veya grafiti kopyası değildir.
 - **Otomobiller, taksi, SUV, panelvan, dolmuş ve otobüs** (`asset/arac.json`, `asset/doku/arac-b.webp`): bu proje için Blender'da kodla kuruldu (`araclar/oto.py`). Belirli bir marka veya model kopyalanmadı.
-- **Tramvay, vapur, motosiklet ve scooter** (`asset/arac.json`, `asset/doku/arac-a.webp`): mint.gg, CC0 1.0 (https://mint.gg/free-3d-models). `araclar/arac.mjs` ile küçültüldü ve renkleri uyarlandı.
-- **Satıcı arabaları, sokak sanatçıları, kediler, köpekler, güvercinler, banklar, saksılar, çocuk parkı, bisikletler, tekneler ve çatı eşyası** (`asset/canli.json`, `asset/doku/canli-*.webp`): mint.gg, CC0 1.0. Model adları `araclar/sokak-liste.mjs` içindedir.
-- **Dükkân ve ev içi eşyaları** (`asset/ic.json`, `asset/doku/ic-*.webp`): mint.gg, CC0 1.0. Model adları `araclar/ic-liste.mjs` içindedir; `araclar/pisir.py` ile küçültüldü.
+- **Tramvay, vapur, motosiklet ve scooter** (`asset/arac.json`, `asset/doku/arac-a.webp`): bu proje için Blender'da kodla kuruldu (`araclar/tasit.py`). Kurum amblemi veya marka kullanılmadı.
+- **Sokak sanatçıları, süpürgeci, kediler, köpekler, güvercin ve martı** (`asset/canli.json`, `asset/doku/canli-a.webp`): mint.gg, CC0 1.0 (https://mint.gg/free-3d-models).
+- **Satıcı arabaları, büfe, banklar, saksılar ve çiçekler, çocuk parkı, bisikletler, tekneler ve çatı eşyası** (`asset/canli.json`, `asset/doku/canli-b.webp`): bu proje için Blender'da kodla kuruldu (`araclar/sokak.py`).
+- **Dükkân ve ev içi eşyaları** (`asset/ic.json`, `asset/doku/ic-*.webp`): bu proje için Blender'da kodla kuruldu (`araclar/ic.py`). Yüzeyler de kodla üretildi; hazır model veya fotoğraf dokusu içermez.
 - **Dükkân ve ev içi zemin ve duvarları** (`asset/doku/oda.webp`): ambientCG, CC0 1.0: WoodFloor007, WoodFloor016, WoodFloor010, Tiles014, Terrazzo012, Marble004, Tiles010, Tiles131, Tiles107, Planks014, PaintedPlaster017, Carpet012, Concrete016, Tiles036, Bricks012, Terrazzo005.
 - **Raf ürünleri, menüler, afişler, kitap kapakları** (`js/mekan.js`): bu proje için kodla çizildi; ürün adları uydurmadır.
 - **Ağaçlar** (`asset/agac.json`, `asset/doku/agac.webp`): ez-tree, Copyright (c) 2024 Daniel Greenheck, MIT lisansı (https://github.com/dgreenheck/ez-tree). Lisans metni: `asset/EZTREE-LISANS.txt`. Kabuk dokusu: Poly Haven, bark_willow_02, CC0.
 - **Sokak müziği** (`asset/ses/{akordeon,keman,cello,gitar,saks}.mp3`): `araclar/muzik.py` ile üretildi. Çalgı sesleri: Fluid R3 GM SoundFont, Frank Wen, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/us/) (https://github.com/gleitz/midi-js-soundfonts). Akordeon, gitar ve saksafon parçaları bu oyun için yazıldı; keman Pachelbel'in Re majör Kanon'unu, çello Bach'ın 1. süit prelüdünü çalar (telif süresi dolmuş eserler).
 - **Sesler** (`asset/ses/`, müzik dışındakiler): OpenGameArt, CC0 1.0. Adımlar: Fantozzi's Footsteps ve Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds, CC0) birleşimi; martılar: Solo Seagull Sound Effects; şehir: Misc SFX Pack; trafik: 100 CC0 SFX #2; deniz: Sea and River Wave Sounds; kedi: Meow ve Baby Animals Sounds Pack; vapur: Foghorn; menü: Menu Sounds ve 10 Clicks and Switches. Tramvay çanı kodla üretilir.
-- **Pencere çizimleri, dükkân içleri, kafe masa ve sandalyeleri, simit ve kestane arabası, tezgâhlar, tablolar, Boğa**: bu proje için kodla üretildi (`js/`).
+- **Pencere çizimleri, tablolar, Boğa**: bu proje için kodla üretildi (`js/`, `araclar/boga.py`).
 - **three.js** r147: MIT.
 
 Kaydı olmayan cephelere cadde dokusuna göre dükkân eklenir; bunların tabelasında ad değil tür yazar. Ayarlardaki "Dükkân adları: Uydurma" seçeneği gerçek adların yerine oyunun kendi adlarını koyar.
