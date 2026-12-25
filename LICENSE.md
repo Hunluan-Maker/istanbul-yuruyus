@@ -16,6 +16,20 @@
   - [Altıyol - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Alt%C4%B1yol_-_panoramio.jpg), M. PINARCI, CC BY-SA 3.0
   - [Kadıköy Boğa Heykeli 1574](https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_-_Kad%C4%B1k%C3%B6y_Bo%C4%9Fa_Heykeli_1574.jpg) ve [1575](https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_-_Kad%C4%B1k%C3%B6y_Bo%C4%9Fa_Heykeli_1575.jpg), Phyrexian, CC BY-SA 4.0
   - [Kadıköy Bahariye Street.jpg](https://commons.wikimedia.org/wiki/File:Kad%C4%B1k%C3%B6y_Bahariye_Street.jpg), Antoloji, CC BY-SA 4.0
+- **Beyoğlu'nun simge yapıları ve cephe renkleri** (`js/simge.js`, `js/semt.js`): Kodla modellendi. Oran ve renkler için aşağıdaki Wikimedia Commons fotoğraflarına bakıldı; fotoğrafların kendisi projede yoktur.
+  - [Galatasaray Square and Istıklal Avenue during a curfew.jpg](https://commons.wikimedia.org/wiki/File%3AGalatasaray_Square_and_Ist%C4%B1klal_Avenue_during_a_curfew.jpg), Myrat, CC BY-SA 4.0
+  - [Istanbul, Turkey (November 2023) - 429.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_Turkey_%28November_2023%29_-_429.jpg), Another Believer, CC BY-SA 4.0
+  - [Istanbul asv2020-02 img44 Beyoğlu Municipality.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul_asv2020-02_img44_Beyo%C4%9Flu_Municipality.jpg), A.Savin, FAL
+  - [Building at Kuloğlu Faik Paşa Caddesi No. 15.jpg](https://commons.wikimedia.org/wiki/File%3ABuilding_at_Kulo%C4%9Flu_Faik_Pa%C5%9Fa_Caddesi_No._15.jpg), Vano111ru, CC BY-SA 4.0
+  - [Arif Bey Apartmanı, Kuloğlu.jpg](https://commons.wikimedia.org/wiki/File%3AArif_Bey_Apartman%C4%B1%2C_Kulo%C4%9Flu.jpg), Özgür Arda BAYRAM</a, CC BY-SA 3.0
+  - [Konut — Pürtelaş Hasan Efendi, Lenger, 21.jpg](https://commons.wikimedia.org/wiki/File%3AKonut_%E2%80%94_P%C3%BCrtela%C5%9F_Hasan_Efendi%2C_Lenger%2C_21.jpg), Özgür Arda BAYRAM</a, CC BY-SA 3.0
+  - [Galata Kulesi (07052023).jpg](https://commons.wikimedia.org/wiki/File%3AGalata_Kulesi_%2807052023%29.jpg), HuseynAZE99, CC BY-SA 4.0
+  - [Galata tower 01 23.jpg](https://commons.wikimedia.org/wiki/File%3AGalata_tower_01_23.jpg), GrandEscogriffe, CC BY-SA 4.0
+  - [St. Anthony of Padua Church - Beyoğlu, İstanbul, Turkey - October 10, 2025.jpg](https://commons.wikimedia.org/wiki/File%3ASt._Anthony_of_Padua_Church_-_Beyo%C4%9Flu%2C_%C4%B0stanbul%2C_Turkey_-_October_10%2C_2025.jpg), Giorgio Galeotti, CC BY-SA 4.0
+  - [Taksim Square Beyoğlu, İstanbul 2023.05.07.jpg](https://commons.wikimedia.org/wiki/File%3ATaksim_Square_Beyo%C4%9Flu%2C_%C4%B0stanbul_2023.05.07.jpg), Wiki leylek, CC BY 4.0
+  - [Taksim Cumhuriyet Anıtı 2018-08-21 12.08.21 1791884879.JPG](https://commons.wikimedia.org/wiki/File%3ATaksim_Cumhuriyet_An%C4%B1t%C4%B1_2018-08-21_12.08.21_1791884879.JPG), Antonina Vyshnevska, CC BY-SA 4.0
+  - [İstanbul (20.03.2023) 44.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%B0stanbul_%2820.03.2023%29_44.jpg), Gargarapalvin, CC BY 4.0
+  - [Istanbul, Turkey (November 2023) - 659.jpg](https://commons.wikimedia.org/wiki/File%3AIstanbul%2C_Turkey_%28November_2023%29_-_659.jpg), Another Believer, CC BY-SA 4.0
 - **Lamba** (`asset/esya.json`): KayKit City Builder Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LISANS.txt`.
 - **Manav kasaları** (`asset/lokanta.json`): KayKit Restaurant Bits, Kay Lousberg, CC0. Bkz. `asset/KAYKIT-LOKANTA-LISANS.txt`.
 - **Yüzey dokuları** (`asset/doku/*.jpg`): ambientCG, CC0 1.0: Asphalt009, PavingStones029, PavingStones109, PavingStones001, PavingStones134, PaintedPlaster017, PaintedPlaster012, Bricks012 (https://ambientcg.com, lisans: https://docs.ambientcg.com/license). `araclar/doku.py` ile küçültüldü.
